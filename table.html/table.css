@@ -1,0 +1,88 @@
+:
+  body{
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: #f0f2f3;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+    margin:0;
+    padding:20px;
+  }
+
+  .card{
+    width: 820px;              
+    max-width: 95%;
+    background: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(16,24,40,0.08);
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+
+  table.leaderboard{
+    width:100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  /* header */
+  .leaderboard thead th{
+    background: purple;
+    color: #fff;
+    text-align: left;
+    font-weight: 600;
+    padding: 20px 28px;
+    font-size: 18px;
+    letter-spacing: 0.2px;
+  }
+
+  /* rounded top corners for header row */
+  .leaderboard thead th:first-child{ border-top-left-radius: 8px; }
+  .leaderboard thead th:last-child{ border-top-right-radius: 8px; }
+
+  /* body rows */
+  .leaderboard tbody tr{
+    border-bottom: 1px solid var(--border);
+    background: #fff;
+  }
+
+  .leaderboard tbody td{
+    padding: 20px 28px;
+    color: #6b6b6b;
+    font-weight: 300;
+    vertical-align: middle;
+  }
+
+  /* column widths & alignment */
+  .col-rank{ width: 10%; color: var(--muted); font-weight: 600; }
+  .col-name{ width: 40%; font-weight: 500; color: #2b2b2b; }
+  .col-points{ width: 25%; text-align:center; font-weight:600; color:#2b2b2b; }
+  .col-team{ width: 25%; text-align:right; font-weight:600; color:#2b2b2b; }
+
+  /* teal accents for specific cells (Sally and Students) */
+  .accent { color: var(--teal); }
+
+  /* bottom teal rule like in the picture */
+  .bottom-rule{
+    height:4px;
+    background: var(--teal);
+    margin-top: 10px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  /* make header text spaced like "Rank  Name  Points  Team" */
+  @media (max-width:560px){
+    .leaderboard thead th, .leaderboard tbody td{ padding:12px; font-size:14px; }
+    .col-team{ text-align:left; }
+    .col-points{ text-align:left; }
+  }
+
+  :root{
+    --teal: purple; /* header / accent */
+    --light: #f6f6f6;
+    --muted: #9b9b9b;
+    --card-bg: #ffffff;
+    --border: #e6e6e6;
+  }

@@ -1,0 +1,97 @@
+/* Reset basic styles */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card container */
+.profile-card {
+  background: white;
+  width: 300px;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Profile image */
+.profile-card .avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Text styling */
+.profile-card h2 {
+  font-size: 22px;
+  margin: 10px 0 5px;
+}
+
+.profile-card h4 {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* Social icons */
+.social-icons a {
+  text-decoration: none;
+  font-size: 22px;
+  margin: 0 8px;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: ;
+}
+
+/* Button style */
+button {
+  background-color: #222;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #444;
+}
+
+
+
+ul, li, a{
+  text-decoration: none;
+  list-style-type: none;
+  display: flex;
+  margin-right: 9px;
+}
+a{
+  text-decoration: none;
+  color: white;
+  padding: 10px;
+  background-color: green;
+  
+}
+a:hover{
+  box-shadow: 0 3px 4px rgb(0, 0, 0, 0.4);
+  background-color: white;
+  color: black;
+}
